@@ -1,22 +1,26 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T21:11:29Z",
-  "checkedAt": "2026-11-28T07:41:20Z",
-  "lastAttemptAt": "2026-11-28T07:41:20Z",
+  "generatedAt": "2026-11-28T19:57:10Z",
+  "checkedAt": "2026-11-28T19:57:10Z",
+  "lastAttemptAt": "2026-11-28T19:57:10Z",
   "dataAsOf": "2026-11-26",
   "windowStart": "2026-11-18",
   "refreshCadenceHours": 6,
   "sourcesChecked": [
-    "Federal Reserve",
     "European Central Bank",
     "U.S. Bureau of Economic Analysis",
     "Bank of England",
     "NPR",
     "BBC News"
   ],
-  "staleSources": [],
+  "staleSources": [
+    {
+      "source": "Federal Reserve",
+      "reason": "Federal Reserve: HTTP Error 404: Not Found"
+    }
+  ],
   "briefingStale": false,
-  "freshStoryCount": 6,
+  "freshStoryCount": 4,
   "stories": [
     {
       "id": "884d8191bee678b7",
@@ -29,21 +33,6 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_campaign=rss&at_medium=RSS",
       "tags": [
         "Trade"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "d13b8786a9d4398a",
-      "title": "Scots react to news of rising energy prices",
-      "preview": "Scots describe how an increase in energy bills will affect them.",
-      "summary": "Scots describe how an increase in energy bills will affect them.",
-      "whyItMatters": "Persistent inflation can keep bond yields higher and reduce the diversification benefit of nominal bonds during supply shocks. The practical response is usually broad diversification and an intentional duration mix, not a reaction to one data point.",
-      "publishedAt": "2026-11-25T16:56:47Z",
-      "sourceLabel": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/videos/cmqlq07d71yko?at_campaign=rss&at_medium=RSS",
-      "tags": [
-        "Inflation"
       ],
       "readingMinutes": 1,
       "editorial": false
@@ -95,21 +84,6 @@
       ],
       "readingMinutes": 1,
       "editorial": false
-    },
-    {
-      "id": "65e2fa1a9c93b3ab",
-      "title": "Boris Vujčić: Financial Stability Review - November 2026",
-      "preview": "European Central Bank published this update. Open the source for the underlying release and methodology.",
-      "summary": "European Central Bank published this update. Open the source for the underlying release and methodology.",
-      "whyItMatters": "Tighter credit can slow investment and consumption with a lag. That can pressure risky assets while improving the relative role of high-quality bonds, but the direction depends on whether inflation is also cooling.",
-      "publishedAt": "2026-11-18T09:00:00Z",
-      "sourceLabel": "European Central Bank",
-      "sourceUrl": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261118~86f1e8147e.en.pdf",
-      "tags": [
-        "Credit"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
     }
   ],
   "archive": [
@@ -139,6 +113,21 @@
       "sourceUrl": "https://www.bbc.co.uk/news/videos/c3x29v11ed1xo?at_campaign=rss&at_medium=RSS",
       "tags": [
         "Trade"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
+    {
+      "id": "d13b8786a9d4398a",
+      "title": "Scots react to news of rising energy prices",
+      "preview": "Scots describe how an increase in energy bills will affect them.",
+      "summary": "Scots describe how an increase in energy bills will affect them.",
+      "whyItMatters": "Persistent inflation can keep bond yields higher and reduce the diversification benefit of nominal bonds during supply shocks. The practical response is usually broad diversification and an intentional duration mix, not a reaction to one data point.",
+      "publishedAt": "2026-11-25T16:56:47Z",
+      "sourceLabel": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/cmqlq07d71yko?at_campaign=rss&at_medium=RSS",
+      "tags": [
+        "Inflation"
       ],
       "readingMinutes": 1,
       "editorial": false
@@ -185,6 +174,21 @@
       "tags": [
         "Rates",
         "Inflation"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
+    {
+      "id": "65e2fa1a9c93b3ab",
+      "title": "Boris Vujčić: Financial Stability Review - November 2026",
+      "preview": "European Central Bank published this update. Open the source for the underlying release and methodology.",
+      "summary": "European Central Bank published this update. Open the source for the underlying release and methodology.",
+      "whyItMatters": "Tighter credit can slow investment and consumption with a lag. That can pressure risky assets while improving the relative role of high-quality bonds, but the direction depends on whether inflation is also cooling.",
+      "publishedAt": "2026-11-18T09:00:00Z",
+      "sourceLabel": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261118~86f1e8147e.en.pdf",
+      "tags": [
+        "Credit"
       ],
       "readingMinutes": 1,
       "editorial": false
@@ -1606,37 +1610,6 @@
       "sourceUrl": "https://www.npr.org/2026/08/04/nx-s1-5918538/apple-will-invest-tariff-refund-into-u-s-manufacturing",
       "tags": [
         "Trade"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "af11c8cb9ad6b7f4",
-      "title": "Mortgage rates hit their highest level in a year, driven by war and inflation concerns",
-      "preview": "The 30-year fixed-rate mortgage reached 6.66% on average Thursday.",
-      "summary": "The 30-year fixed-rate mortgage reached 6.66% on average Thursday.",
-      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
-      "publishedAt": "2026-07-30T20:37:59Z",
-      "sourceLabel": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/07/30/nx-s1-5913851/mortgage-rates-one-year-high-july-2026",
-      "tags": [
-        "Rates",
-        "Inflation"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "c65c9badfc1faf2d",
-      "title": "Bank holds interest rates but says it is ready to raise them if Iran war escalates",
-      "preview": "The Bank also expects the economy to grow more than previously forecast this year, although uncertainties remain because of the Iran war.",
-      "summary": "The Bank also expects the economy to grow more than previously forecast this year, although uncertainties remain because of the Iran war.",
-      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
-      "publishedAt": "2026-07-30T16:33:40Z",
-      "sourceLabel": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cp8e6m4rndgo?at_campaign=rss&at_medium=RSS",
-      "tags": [
-        "Rates"
       ],
       "readingMinutes": 1,
       "editorial": false
