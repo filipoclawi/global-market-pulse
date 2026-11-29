@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-11-29T07:18:30Z",
-  "checkedAt": "2026-11-29T07:18:30Z",
-  "lastAttemptAt": "2026-11-29T07:18:30Z",
+  "checkedAt": "2026-11-29T20:27:02Z",
+  "lastAttemptAt": "2026-11-29T20:27:02Z",
   "dataAsOf": "2026-11-29",
   "windowStart": "2026-11-19",
   "refreshCadenceHours": 6,
@@ -24,7 +24,7 @@
       "preview": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
       "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
       "whyItMatters": "Persistent inflation can keep bond yields higher and reduce the diversification benefit of nominal bonds during supply shocks. The practical response is usually broad diversification and an intentional duration mix, not a reaction to one data point.",
-      "publishedAt": "2026-11-29T06:55:43Z",
+      "publishedAt": "2026-11-29T08:54:20Z",
       "sourceLabel": "BBC News",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_campaign=rss&at_medium=RSS",
       "tags": [
