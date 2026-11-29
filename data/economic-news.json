@@ -1,27 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T19:57:10Z",
-  "checkedAt": "2026-11-28T19:57:10Z",
-  "lastAttemptAt": "2026-11-28T19:57:10Z",
-  "dataAsOf": "2026-11-26",
-  "windowStart": "2026-11-18",
+  "generatedAt": "2026-11-29T07:18:30Z",
+  "checkedAt": "2026-11-29T07:18:30Z",
+  "lastAttemptAt": "2026-11-29T07:18:30Z",
+  "dataAsOf": "2026-11-29",
+  "windowStart": "2026-11-19",
   "refreshCadenceHours": 6,
   "sourcesChecked": [
+    "Federal Reserve",
     "European Central Bank",
     "U.S. Bureau of Economic Analysis",
     "Bank of England",
     "NPR",
     "BBC News"
   ],
-  "staleSources": [
-    {
-      "source": "Federal Reserve",
-      "reason": "Federal Reserve: HTTP Error 404: Not Found"
-    }
-  ],
+  "staleSources": [],
   "briefingStale": false,
-  "freshStoryCount": 4,
+  "freshStoryCount": 5,
   "stories": [
+    {
+      "id": "d24729d158356512",
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "preview": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+      "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+      "whyItMatters": "Persistent inflation can keep bond yields higher and reduce the diversification benefit of nominal bonds during supply shocks. The practical response is usually broad diversification and an intentional duration mix, not a reaction to one data point.",
+      "publishedAt": "2026-11-29T06:55:43Z",
+      "sourceLabel": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_campaign=rss&at_medium=RSS",
+      "tags": [
+        "Inflation"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
     {
       "id": "884d8191bee678b7",
       "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
