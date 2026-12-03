@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:13:07Z",
-  "checkedAt": "2026-12-02T02:13:07Z",
-  "lastAttemptAt": "2026-12-02T02:13:07Z",
-  "dataAsOf": "2026-12-01",
-  "windowStart": "2026-11-22",
+  "generatedAt": "2026-12-03T07:05:53Z",
+  "checkedAt": "2026-12-03T07:05:53Z",
+  "lastAttemptAt": "2026-12-03T07:05:53Z",
+  "dataAsOf": "2026-12-02",
+  "windowStart": "2026-11-23",
   "refreshCadenceHours": 6,
   "sourcesChecked": [
     "Federal Reserve",
@@ -16,8 +16,23 @@
   ],
   "staleSources": [],
   "briefingStale": false,
-  "freshStoryCount": 5,
+  "freshStoryCount": 4,
   "stories": [
+    {
+      "id": "92d357909e1596b1",
+      "title": "GDP by County and Personal Income by County, 2025",
+      "preview": "Real gross domestic product (GDP) increased in 2,131 counties, decreased in 947 counties, and was unchanged in 37 counties in 2025. County-level changes ranged from a 127.2 percent increase in Esmeralda County, NV, to a 32.4…",
+      "summary": "Real gross domestic product (GDP) increased in 2,131 counties, decreased in 947 counties, and was unchanged in 37 counties in 2025. County-level changes ranged from a 127.2 percent increase in Esmeralda County, NV, to a 32.4 percent decline in Haskell County, KS. Personal income, in current dollars, increased in 3,087 counties, and decreased in 28 counties in 2025. County-level changes ranged from a 49.5 percent increase in Cochran County, TX, to a 16.9 percent decline in Haskell County, KS.",
+      "whyItMatters": "Growth affects corporate earnings and credit risk, while slower growth can eventually support high-quality bonds. Treat one release as evidence for the cycle, not as a stand-alone signal to switch asset classes.",
+      "publishedAt": "2026-12-02T13:30:00Z",
+      "sourceLabel": "U.S. Bureau of Economic Analysis",
+      "sourceUrl": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+      "tags": [
+        "Growth"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
     {
       "id": "554f4cdcbae82b93",
       "title": "Below-inflation public sector pay would be a 'disgrace', union says",
@@ -34,16 +49,16 @@
       "editorial": false
     },
     {
-      "id": "884d8191bee678b7",
-      "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-      "preview": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
-      "summary": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
-      "whyItMatters": "Trade restrictions can raise costs and weaken growth at the same time. This argues for geographic diversification and for avoiding a portfolio that depends on one inflation or policy outcome.",
-      "publishedAt": "2026-11-26T19:55:58Z",
+      "id": "a9fadd39e7caeecf",
+      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+      "preview": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+      "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+      "whyItMatters": "Persistent inflation can keep bond yields higher and reduce the diversification benefit of nominal bonds during supply shocks. The practical response is usually broad diversification and an intentional duration mix, not a reaction to one data point.",
+      "publishedAt": "2026-11-30T15:11:54Z",
       "sourceLabel": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_campaign=rss&at_medium=RSS",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_campaign=rss&at_medium=RSS",
       "tags": [
-        "Trade"
+        "Inflation"
       ],
       "readingMinutes": 1,
       "editorial": false
@@ -64,55 +79,9 @@
       ],
       "readingMinutes": 1,
       "editorial": false
-    },
-    {
-      "id": "6830aad901d1c5d7",
-      "title": "Personal Income and Outlays, October 2026",
-      "preview": "Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)–personal income less…",
-      "summary": "Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)–personal income less personal current taxes–increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays–the sum of PCE, personal interest payments, and personal current transfer payments–increased $69.3 billion in October. Personal saving was $1.00 trillion, and the personal saving rate–personal saving as a percentage of DPI–was 4.1 percent.",
-      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
-      "publishedAt": "2026-11-25T13:30:00Z",
-      "sourceLabel": "U.S. Bureau of Economic Analysis",
-      "sourceUrl": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-      "tags": [
-        "Rates",
-        "Growth"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "328610b8abcb7bbe",
-      "title": "Philip R. Lane: Climate change and monetary policy",
-      "preview": "European Central Bank published this update. Open the source for the underlying release and methodology.",
-      "summary": "European Central Bank published this update. Open the source for the underlying release and methodology.",
-      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
-      "publishedAt": "2026-11-23T14:30:00Z",
-      "sourceLabel": "European Central Bank",
-      "sourceUrl": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
-      "tags": [
-        "Rates"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
     }
   ],
   "archive": [
-    {
-      "id": "a9fadd39e7caeecf",
-      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-      "preview": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-      "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-      "whyItMatters": "Persistent inflation can keep bond yields higher and reduce the diversification benefit of nominal bonds during supply shocks. The practical response is usually broad diversification and an intentional duration mix, not a reaction to one data point.",
-      "publishedAt": "2026-11-30T15:11:54Z",
-      "sourceLabel": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_campaign=rss&at_medium=RSS",
-      "tags": [
-        "Inflation"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
     {
       "id": "d24729d158356512",
       "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
@@ -124,6 +93,21 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_campaign=rss&at_medium=RSS",
       "tags": [
         "Inflation"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
+    {
+      "id": "884d8191bee678b7",
+      "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
+      "preview": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
+      "summary": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
+      "whyItMatters": "Trade restrictions can raise costs and weaken growth at the same time. This argues for geographic diversification and for avoiding a portfolio that depends on one inflation or policy outcome.",
+      "publishedAt": "2026-11-26T19:55:58Z",
+      "sourceLabel": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_campaign=rss&at_medium=RSS",
+      "tags": [
+        "Trade"
       ],
       "readingMinutes": 1,
       "editorial": false
@@ -174,6 +158,22 @@
       "editorial": false
     },
     {
+      "id": "6830aad901d1c5d7",
+      "title": "Personal Income and Outlays, October 2026",
+      "preview": "Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)–personal income less…",
+      "summary": "Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)–personal income less personal current taxes–increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent). Personal outlays–the sum of PCE, personal interest payments, and personal current transfer payments–increased $69.3 billion in October. Personal saving was $1.00 trillion, and the personal saving rate–personal saving as a percentage of DPI–was 4.1 percent.",
+      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
+      "publishedAt": "2026-11-25T13:30:00Z",
+      "sourceLabel": "U.S. Bureau of Economic Analysis",
+      "sourceUrl": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+      "tags": [
+        "Rates",
+        "Growth"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
+    {
       "id": "a9db4523cd6738d5",
       "title": "Interest rate affect on Guernsey's housing market",
       "preview": "As interest rates rise, we look at the impact this could have on Guernsey's housing market.",
@@ -182,6 +182,21 @@
       "publishedAt": "2026-11-25T09:56:33Z",
       "sourceLabel": "BBC News",
       "sourceUrl": "https://www.bbc.co.uk/news/videos/c6x29vne7lnko?at_campaign=rss&at_medium=RSS",
+      "tags": [
+        "Rates"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
+    {
+      "id": "328610b8abcb7bbe",
+      "title": "Philip R. Lane: Climate change and monetary policy",
+      "preview": "European Central Bank published this update. Open the source for the underlying release and methodology.",
+      "summary": "European Central Bank published this update. Open the source for the underlying release and methodology.",
+      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
+      "publishedAt": "2026-11-23T14:30:00Z",
+      "sourceLabel": "European Central Bank",
+      "sourceUrl": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
       "tags": [
         "Rates"
       ],
@@ -1589,36 +1604,6 @@
       "publishedAt": "2026-08-05T03:44:30Z",
       "sourceLabel": "BBC News",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cpw9v0gnzxwo?at_campaign=rss&at_medium=RSS",
-      "tags": [
-        "Inflation"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "8700a0859c829c44",
-      "title": "U.S. International Trade in Goods and Services, June 2026",
-      "preview": "Full Text ]]>",
-      "summary": "Full Text ]]>",
-      "whyItMatters": "Trade restrictions can raise costs and weaken growth at the same time. This argues for geographic diversification and for avoiding a portfolio that depends on one inflation or policy outcome.",
-      "publishedAt": "2026-08-04T12:30:00Z",
-      "sourceLabel": "U.S. Bureau of Economic Analysis",
-      "sourceUrl": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-june-2026",
-      "tags": [
-        "Trade"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "f1ae2b447fd56163",
-      "title": "BP's $5.7bn profit highest since 2022 as Iran war pushes up oil price",
-      "preview": "Higher oil prices boost the energy giant's results while environmental groups accuse it of profiteering.",
-      "summary": "Higher oil prices boost the energy giant's results while environmental groups accuse it of profiteering.",
-      "whyItMatters": "Persistent inflation can keep bond yields higher and reduce the diversification benefit of nominal bonds during supply shocks. The practical response is usually broad diversification and an intentional duration mix, not a reaction to one data point.",
-      "publishedAt": "2026-08-04T10:07:05Z",
-      "sourceLabel": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cg5l11m02j3o?at_campaign=rss&at_medium=RSS",
       "tags": [
         "Inflation"
       ],
