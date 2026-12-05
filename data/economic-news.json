@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-04T20:44:49Z",
-  "checkedAt": "2026-12-05T07:38:08Z",
-  "lastAttemptAt": "2026-12-05T07:38:08Z",
+  "checkedAt": "2026-12-05T20:24:43Z",
+  "lastAttemptAt": "2026-12-05T20:24:43Z",
   "dataAsOf": "2026-12-04",
   "windowStart": "2026-11-25",
   "refreshCadenceHours": 6,
@@ -16,7 +16,7 @@
   ],
   "staleSources": [],
   "briefingStale": true,
-  "freshStoryCount": 3,
+  "freshStoryCount": 2,
   "stories": [
     {
       "id": "9efcd9cb9223f1ab",
