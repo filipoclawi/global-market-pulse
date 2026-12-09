@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:13:48Z",
-  "checkedAt": "2026-12-09T03:42:58Z",
-  "lastAttemptAt": "2026-12-09T03:42:58Z",
-  "dataAsOf": "2026-12-08",
+  "generatedAt": "2026-12-09T20:47:16Z",
+  "checkedAt": "2026-12-09T20:47:16Z",
+  "lastAttemptAt": "2026-12-09T20:47:16Z",
+  "dataAsOf": "2026-12-09",
   "windowStart": "2026-11-29",
   "refreshCadenceHours": 6,
   "sourcesChecked": [
@@ -15,9 +15,24 @@
     "BBC News"
   ],
   "staleSources": [],
-  "briefingStale": true,
-  "freshStoryCount": 3,
+  "briefingStale": false,
+  "freshStoryCount": 4,
   "stories": [
+    {
+      "id": "a4d4ddf323db3e6b",
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "preview": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+      "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
+      "publishedAt": "2026-12-09T19:28:25Z",
+      "sourceLabel": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_campaign=rss&at_medium=RSS",
+      "tags": [
+        "Rates"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
     {
       "id": "565b0f0ad99746bb",
       "title": "U.S. International Trade in Goods and Services, October 2026",
@@ -50,22 +65,6 @@
       "editorial": false
     },
     {
-      "id": "9efcd9cb9223f1ab",
-      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
-      "preview": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
-      "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
-      "whyItMatters": "Persistent inflation can keep bond yields higher and reduce the diversification benefit of nominal bonds during supply shocks. The practical response is usually broad diversification and an intentional duration mix, not a reaction to one data point.",
-      "publishedAt": "2026-12-04T12:17:21Z",
-      "sourceLabel": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_campaign=rss&at_medium=RSS",
-      "tags": [
-        "Inflation",
-        "Growth"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
       "id": "92d357909e1596b1",
       "title": "GDP by County and Personal Income by County, 2025",
       "preview": "Real gross domestic product (GDP) increased in 2,131 counties, decreased in 947 counties, and was unchanged in 37 counties in 2025. County-level changes ranged from a 127.2 percent increase in Esmeralda County, NV, to a 32.4…",
@@ -82,6 +81,22 @@
     }
   ],
   "archive": [
+    {
+      "id": "9efcd9cb9223f1ab",
+      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+      "preview": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+      "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+      "whyItMatters": "Persistent inflation can keep bond yields higher and reduce the diversification benefit of nominal bonds during supply shocks. The practical response is usually broad diversification and an intentional duration mix, not a reaction to one data point.",
+      "publishedAt": "2026-12-04T12:17:21Z",
+      "sourceLabel": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_campaign=rss&at_medium=RSS",
+      "tags": [
+        "Inflation",
+        "Growth"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
     {
       "id": "554f4cdcbae82b93",
       "title": "Below-inflation public sector pay would be a 'disgrace', union says",
@@ -443,21 +458,6 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/c6pvgw8gz1k4o?at_campaign=rss&at_medium=RSS",
       "tags": [
         "Inflation"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "a4d4ddf323db3e6b",
-      "title": "US interest rates held steady and economy grows - what it means for you",
-      "preview": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-      "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
-      "publishedAt": "2026-10-29T17:15:05Z",
-      "sourceLabel": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_campaign=rss&at_medium=RSS",
-      "tags": [
-        "Rates"
       ],
       "readingMinutes": 1,
       "editorial": false
