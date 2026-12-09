@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-08T18:13:48Z",
-  "checkedAt": "2026-12-08T18:13:48Z",
-  "lastAttemptAt": "2026-12-08T18:13:48Z",
+  "checkedAt": "2026-12-09T03:42:58Z",
+  "lastAttemptAt": "2026-12-09T03:42:58Z",
   "dataAsOf": "2026-12-08",
-  "windowStart": "2026-11-28",
+  "windowStart": "2026-11-29",
   "refreshCadenceHours": 6,
   "sourcesChecked": [
     "Federal Reserve",
