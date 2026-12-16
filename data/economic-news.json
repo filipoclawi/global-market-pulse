@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T07:47:58Z",
-  "checkedAt": "2026-12-16T05:54:11Z",
-  "lastAttemptAt": "2026-12-16T05:54:11Z",
-  "dataAsOf": "2026-12-11",
+  "generatedAt": "2026-12-16T17:08:05Z",
+  "checkedAt": "2026-12-16T17:08:05Z",
+  "lastAttemptAt": "2026-12-16T17:08:05Z",
+  "dataAsOf": "2026-12-16",
   "windowStart": "2026-12-06",
   "refreshCadenceHours": 6,
   "sourcesChecked": [
@@ -16,8 +16,24 @@
   ],
   "staleSources": [],
   "briefingStale": true,
-  "freshStoryCount": 1,
+  "freshStoryCount": 2,
   "stories": [
+    {
+      "id": "ca43ca122b492094",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "preview": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
+      "publishedAt": "2026-12-16T09:11:30Z",
+      "sourceLabel": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_campaign=rss&at_medium=RSS",
+      "tags": [
+        "Rates",
+        "Inflation"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
     {
       "id": "12e9a516de1e6aff",
       "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
@@ -44,21 +60,6 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_campaign=rss&at_medium=RSS",
       "tags": [
         "Inflation"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "0500a73f516c3200",
-      "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
-      "preview": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
-      "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
-      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
-      "publishedAt": "2026-12-09T19:12:42Z",
-      "sourceLabel": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_campaign=rss&at_medium=RSS",
-      "tags": [
-        "Rates"
       ],
       "readingMinutes": 1,
       "editorial": false
@@ -104,6 +105,21 @@
       "publishedAt": "2026-12-09T21:02:37Z",
       "sourceLabel": "BBC News",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_campaign=rss&at_medium=RSS",
+      "tags": [
+        "Rates"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
+    {
+      "id": "0500a73f516c3200",
+      "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+      "preview": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
+      "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
+      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
+      "publishedAt": "2026-12-09T19:12:42Z",
+      "sourceLabel": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_campaign=rss&at_medium=RSS",
       "tags": [
         "Rates"
       ],
@@ -1590,21 +1606,6 @@
       "publishedAt": "2026-08-14T08:39:46Z",
       "sourceLabel": "BBC News",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/c78gy6ep3n5o?at_campaign=rss&at_medium=RSS",
-      "tags": [
-        "Trade"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "b9c318bb860966bd",
-      "title": "Businesses feel the strain as the deadline for Trump's 50% Canadian tariff approaches",
-      "preview": "If President Trump's threatened 50% tariffs go through later this month, construction businesses that rely on materials imported from Canada are among those that will suffer.",
-      "summary": "If President Trump's threatened 50% tariffs go through later this month, construction businesses that rely on materials imported from Canada are among those that will suffer.",
-      "whyItMatters": "Trade restrictions can raise costs and weaken growth at the same time. This argues for geographic diversification and for avoiding a portfolio that depends on one inflation or policy outcome.",
-      "publishedAt": "2026-08-13T21:08:14Z",
-      "sourceLabel": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/08/13/nx-s1-5927326-e1/businesses-feel-the-strain-as-the-deadline-for-trumps-50-canadian-tariff-approaches",
       "tags": [
         "Trade"
       ],
