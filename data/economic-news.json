@@ -1,26 +1,22 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-14T07:47:58Z",
-  "checkedAt": "2026-12-15T10:01:06Z",
-  "lastAttemptAt": "2026-12-15T10:01:06Z",
+  "checkedAt": "2026-12-16T05:54:11Z",
+  "lastAttemptAt": "2026-12-16T05:54:11Z",
   "dataAsOf": "2026-12-11",
-  "windowStart": "2026-12-05",
+  "windowStart": "2026-12-06",
   "refreshCadenceHours": 6,
   "sourcesChecked": [
+    "Federal Reserve",
     "European Central Bank",
     "U.S. Bureau of Economic Analysis",
     "Bank of England",
     "NPR",
     "BBC News"
   ],
-  "staleSources": [
-    {
-      "source": "Federal Reserve",
-      "reason": "Federal Reserve: HTTP Error 404: Not Found"
-    }
-  ],
+  "staleSources": [],
   "briefingStale": true,
-  "freshStoryCount": 2,
+  "freshStoryCount": 1,
   "stories": [
     {
       "id": "12e9a516de1e6aff",
