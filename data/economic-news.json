@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:08:05Z",
-  "checkedAt": "2026-12-16T23:59:46Z",
-  "lastAttemptAt": "2026-12-16T23:59:46Z",
-  "dataAsOf": "2026-12-16",
-  "windowStart": "2026-12-06",
+  "generatedAt": "2026-12-17T05:45:24Z",
+  "checkedAt": "2026-12-17T05:45:24Z",
+  "lastAttemptAt": "2026-12-17T05:45:24Z",
+  "dataAsOf": "2026-12-17",
+  "windowStart": "2026-12-07",
   "refreshCadenceHours": 6,
   "sourcesChecked": [
     "Federal Reserve",
@@ -16,8 +16,23 @@
   ],
   "staleSources": [],
   "briefingStale": true,
-  "freshStoryCount": 2,
+  "freshStoryCount": 3,
   "stories": [
+    {
+      "id": "6df61f07764b7592",
+      "title": "Interest rate vote on knife-edge ahead of decision",
+      "preview": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+      "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
+      "publishedAt": "2026-12-17T00:07:29Z",
+      "sourceLabel": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_campaign=rss&at_medium=RSS",
+      "tags": [
+        "Rates"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
     {
       "id": "ca43ca122b492094",
       "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
@@ -50,21 +65,6 @@
       "editorial": false
     },
     {
-      "id": "2249730c1b3ee43c",
-      "title": "US inflation steady at 3.7% - here's what is happening with prices",
-      "preview": "US inflation eased slightly in November due to lower petrol prices.",
-      "summary": "US inflation eased slightly in November due to lower petrol prices.",
-      "whyItMatters": "Persistent inflation can keep bond yields higher and reduce the diversification benefit of nominal bonds during supply shocks. The practical response is usually broad diversification and an intentional duration mix, not a reaction to one data point.",
-      "publishedAt": "2026-12-10T14:37:50Z",
-      "sourceLabel": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_campaign=rss&at_medium=RSS",
-      "tags": [
-        "Inflation"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
       "id": "565b0f0ad99746bb",
       "title": "U.S. International Trade in Goods and Services, October 2026",
       "preview": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised) to $120.3 billion…",
@@ -81,6 +81,21 @@
     }
   ],
   "archive": [
+    {
+      "id": "2249730c1b3ee43c",
+      "title": "US inflation steady at 3.7% - here's what is happening with prices",
+      "preview": "US inflation eased slightly in November due to lower petrol prices.",
+      "summary": "US inflation eased slightly in November due to lower petrol prices.",
+      "whyItMatters": "Persistent inflation can keep bond yields higher and reduce the diversification benefit of nominal bonds during supply shocks. The practical response is usually broad diversification and an intentional duration mix, not a reaction to one data point.",
+      "publishedAt": "2026-12-10T14:37:50Z",
+      "sourceLabel": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_campaign=rss&at_medium=RSS",
+      "tags": [
+        "Inflation"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
     {
       "id": "a4d4ddf323db3e6b",
       "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
@@ -1591,21 +1606,6 @@
       "publishedAt": "2026-08-16T11:46:27Z",
       "sourceLabel": "NPR",
       "sourceUrl": "https://www.npr.org/2026/08/16/nx-s1-5930384/companies-are-getting-tariff-refunds-of-up-to-2-billion-from-the-trump-administration",
-      "tags": [
-        "Trade"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "adae0c82fd82ae7f",
-      "title": "US says dozens of countries helped China dodge Trump's tariffs",
-      "preview": "A new US report said China had moved goods through nations with lower tariffs to dodge higher levies.",
-      "summary": "A new US report said China had moved goods through nations with lower tariffs to dodge higher levies.",
-      "whyItMatters": "Trade restrictions can raise costs and weaken growth at the same time. This argues for geographic diversification and for avoiding a portfolio that depends on one inflation or policy outcome.",
-      "publishedAt": "2026-08-14T08:39:46Z",
-      "sourceLabel": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c78gy6ep3n5o?at_campaign=rss&at_medium=RSS",
       "tags": [
         "Trade"
       ],
