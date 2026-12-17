@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T05:45:24Z",
-  "checkedAt": "2026-12-17T05:45:24Z",
-  "lastAttemptAt": "2026-12-17T05:45:24Z",
+  "generatedAt": "2026-12-17T12:55:42Z",
+  "checkedAt": "2026-12-17T12:55:42Z",
+  "lastAttemptAt": "2026-12-17T12:55:42Z",
   "dataAsOf": "2026-12-17",
   "windowStart": "2026-12-07",
   "refreshCadenceHours": 6,
@@ -15,9 +15,86 @@
     "BBC News"
   ],
   "staleSources": [],
-  "briefingStale": true,
-  "freshStoryCount": 3,
+  "briefingStale": false,
+  "freshStoryCount": 5,
   "stories": [
+    {
+      "id": "de75844f7ded302e",
+      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+      "preview": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+      "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
+      "publishedAt": "2026-12-17T12:20:07Z",
+      "sourceLabel": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_campaign=rss&at_medium=RSS",
+      "tags": [
+        "Rates"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
+    {
+      "id": "51a4fbdade085b09",
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "preview": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+      "summary": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
+      "publishedAt": "2026-12-17T12:00:00Z",
+      "sourceLabel": "Bank of England",
+      "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "tags": [
+        "Rates"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
+    {
+      "id": "02458ddc22e502f6",
+      "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+      "preview": "Exchange of letters between the Governor and the Chancellor",
+      "summary": "Exchange of letters between the Governor and the Chancellor",
+      "whyItMatters": "Persistent inflation can keep bond yields higher and reduce the diversification benefit of nominal bonds during supply shocks. The practical response is usually broad diversification and an intentional duration mix, not a reaction to one data point.",
+      "publishedAt": "2026-12-17T12:00:00Z",
+      "sourceLabel": "Bank of England",
+      "sourceUrl": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+      "tags": [
+        "Inflation"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
+    {
+      "id": "65f03ed7ddc8b7f4",
+      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+      "preview": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
+      "summary": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
+      "whyItMatters": "Trade restrictions can raise costs and weaken growth at the same time. This argues for geographic diversification and for avoiding a portfolio that depends on one inflation or policy outcome.",
+      "publishedAt": "2026-12-17T00:01:02Z",
+      "sourceLabel": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_campaign=rss&at_medium=RSS",
+      "tags": [
+        "Trade"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
+    {
+      "id": "565b0f0ad99746bb",
+      "title": "U.S. International Trade in Goods and Services, October 2026",
+      "preview": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised) to $120.3 billion…",
+      "summary": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised) to $120.3 billion in October, as imports increased more than exports. The goods deficit increased $14.6 billion in October to $150.3 billion. The services surplus decreased $1.2 billion in October to $30.0 billion.",
+      "whyItMatters": "Trade restrictions can raise costs and weaken growth at the same time. This argues for geographic diversification and for avoiding a portfolio that depends on one inflation or policy outcome.",
+      "publishedAt": "2026-12-08T13:30:00Z",
+      "sourceLabel": "U.S. Bureau of Economic Analysis",
+      "sourceUrl": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "tags": [
+        "Trade"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    }
+  ],
+  "archive": [
     {
       "id": "6df61f07764b7592",
       "title": "Interest rate vote on knife-edge ahead of decision",
@@ -64,23 +141,6 @@
       "readingMinutes": 1,
       "editorial": false
     },
-    {
-      "id": "565b0f0ad99746bb",
-      "title": "U.S. International Trade in Goods and Services, October 2026",
-      "preview": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised) to $120.3 billion…",
-      "summary": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised) to $120.3 billion in October, as imports increased more than exports. The goods deficit increased $14.6 billion in October to $150.3 billion. The services surplus decreased $1.2 billion in October to $30.0 billion.",
-      "whyItMatters": "Trade restrictions can raise costs and weaken growth at the same time. This argues for geographic diversification and for avoiding a portfolio that depends on one inflation or policy outcome.",
-      "publishedAt": "2026-12-08T13:30:00Z",
-      "sourceLabel": "U.S. Bureau of Economic Analysis",
-      "sourceUrl": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-      "tags": [
-        "Trade"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    }
-  ],
-  "archive": [
     {
       "id": "2249730c1b3ee43c",
       "title": "US inflation steady at 3.7% - here's what is happening with prices",
@@ -504,21 +564,6 @@
       "sourceUrl": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-september-2026",
       "tags": [
         "Trade"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "de75844f7ded302e",
-      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-      "preview": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-      "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
-      "publishedAt": "2026-11-04T10:47:31Z",
-      "sourceLabel": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_campaign=rss&at_medium=RSS",
-      "tags": [
-        "Rates"
       ],
       "readingMinutes": 1,
       "editorial": false
@@ -1578,36 +1623,6 @@
       "tags": [
         "Rates",
         "Inflation"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "5ac3b87235f3c5a5",
-      "title": "US-Canada trade talks 'intense' as new tariff deadline looms",
-      "preview": "Mark Carney will need to sell Canadians on any concessions made to the US as negotiators scramble to reach a deal to avoid Trump’s latest tariffs.",
-      "summary": "Mark Carney will need to sell Canadians on any concessions made to the US as negotiators scramble to reach a deal to avoid Trump’s latest tariffs.",
-      "whyItMatters": "Trade restrictions can raise costs and weaken growth at the same time. This argues for geographic diversification and for avoiding a portfolio that depends on one inflation or policy outcome.",
-      "publishedAt": "2026-08-18T00:02:31Z",
-      "sourceLabel": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/crl7600rpnko?at_campaign=rss&at_medium=RSS",
-      "tags": [
-        "Trade"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "259e1d71a6bcec10",
-      "title": "Companies are getting tariff refunds of up to $2 billion from the Trump administration",
-      "preview": "NPR's Danielle Kurtzleben speaks to Wall Street Journal business reporter Theo Francis about refunds some businesses are getting on the billions of dollars they've paid on President Trump's tariffs.",
-      "summary": "NPR's Danielle Kurtzleben speaks to Wall Street Journal business reporter Theo Francis about refunds some businesses are getting on the billions of dollars they've paid on President Trump's tariffs.",
-      "whyItMatters": "Trade restrictions can raise costs and weaken growth at the same time. This argues for geographic diversification and for avoiding a portfolio that depends on one inflation or policy outcome.",
-      "publishedAt": "2026-08-16T11:46:27Z",
-      "sourceLabel": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/08/16/nx-s1-5930384/companies-are-getting-tariff-refunds-of-up-to-2-billion-from-the-trump-administration",
-      "tags": [
-        "Trade"
       ],
       "readingMinutes": 1,
       "editorial": false
