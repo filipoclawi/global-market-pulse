@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T22:00:11Z",
-  "checkedAt": "2026-12-18T05:13:05Z",
-  "lastAttemptAt": "2026-12-18T05:13:05Z",
-  "dataAsOf": "2026-12-17",
+  "generatedAt": "2026-12-18T12:36:20Z",
+  "checkedAt": "2026-12-18T12:36:20Z",
+  "lastAttemptAt": "2026-12-18T12:36:20Z",
+  "dataAsOf": "2026-12-18",
   "windowStart": "2026-12-08",
   "refreshCadenceHours": 6,
   "sourcesChecked": [
@@ -19,14 +19,14 @@
   "freshStoryCount": 6,
   "stories": [
     {
-      "id": "6df61f07764b7592",
-      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-      "preview": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
-      "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+      "id": "12396c3d4019e89f",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "preview": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
       "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
-      "publishedAt": "2026-12-17T15:34:08Z",
+      "publishedAt": "2026-12-18T08:12:12Z",
       "sourceLabel": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_campaign=rss&at_medium=RSS",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_campaign=rss&at_medium=RSS",
       "tags": [
         "Rates",
         "Inflation"
@@ -111,6 +111,22 @@
     }
   ],
   "archive": [
+    {
+      "id": "6df61f07764b7592",
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "preview": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+      "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
+      "publishedAt": "2026-12-17T15:34:08Z",
+      "sourceLabel": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_campaign=rss&at_medium=RSS",
+      "tags": [
+        "Rates",
+        "Inflation"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
     {
       "id": "de75844f7ded302e",
       "title": "What's happening to UK interest rates and what does it mean for mortgages?",
@@ -1623,22 +1639,6 @@
       "sourceUrl": "https://www.npr.org/2026/08/19/g-s1-139156/trump-canada-tariffs",
       "tags": [
         "Trade"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "dc711aa948d78a85",
-      "title": "Global borrowing costs hit fresh highs over oil, AI and inflation concerns",
-      "preview": "Interest rates on long-term US, UK, German and Japanese government debt have soared.",
-      "summary": "Interest rates on long-term US, UK, German and Japanese government debt have soared.",
-      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
-      "publishedAt": "2026-08-18T18:20:08Z",
-      "sourceLabel": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c1k1x1zdywdo?at_campaign=rss&at_medium=RSS",
-      "tags": [
-        "Rates",
-        "Inflation"
       ],
       "readingMinutes": 1,
       "editorial": false
