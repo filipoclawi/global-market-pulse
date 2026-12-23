@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T05:54:29Z",
-  "checkedAt": "2026-12-23T05:54:29Z",
-  "lastAttemptAt": "2026-12-23T05:54:29Z",
+  "generatedAt": "2026-12-23T13:39:51Z",
+  "checkedAt": "2026-12-23T13:39:51Z",
+  "lastAttemptAt": "2026-12-23T13:39:51Z",
   "dataAsOf": "2026-12-23",
   "windowStart": "2026-12-13",
   "refreshCadenceHours": 6,
@@ -16,8 +16,41 @@
   ],
   "staleSources": [],
   "briefingStale": false,
-  "freshStoryCount": 6,
+  "freshStoryCount": 7,
   "stories": [
+    {
+      "id": "642deecb2050f049",
+      "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+      "preview": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the third estimate released today by the U.S. Bureau of Economic Analysis…",
+      "summary": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the third estimate released today by the U.S. Bureau of Economic Analysis (BEA). In the second quarter, real GDP increased 2.2 percent. The contributors to the increase in real GDP in the third quarter were increases in investment, consumer spending, and government spending that were partly offset by a decrease in exports. Imports, which are a subtraction in the calculation of GDP, increased. At the state level, real GDP ranged from an 8.8 percent increase in North Dakota to a 1.3 percent increase in Kansas.",
+      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
+      "publishedAt": "2026-12-23T13:30:00Z",
+      "sourceLabel": "U.S. Bureau of Economic Analysis",
+      "sourceUrl": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "tags": [
+        "Rates",
+        "Growth",
+        "Trade"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
+    {
+      "id": "0a11a822f06787a6",
+      "title": "Personal Income and Outlays, November 2026",
+      "preview": "Personal income increased $94.3 billion (0.3 percent at a monthly rate) in November, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)-personal income less…",
+      "summary": "Personal income increased $94.3 billion (0.3 percent at a monthly rate) in November, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)-personal income less personal current taxes-increased $85.6 billion (0.3 percent), and personal consumption expenditures (PCE) increased $89.2 billion (0.4 percent). Personal outlays-the sum of PCE, personal interest payments, and personal current transfer payments-increased $96.0 billion in November. Personal saving was $1.04 trillion, and the personal saving rate-personal saving as a percentage of DPI-was 4.2 percent.",
+      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
+      "publishedAt": "2026-12-23T13:30:00Z",
+      "sourceLabel": "U.S. Bureau of Economic Analysis",
+      "sourceUrl": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "tags": [
+        "Rates",
+        "Growth"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
     {
       "id": "94da262660b0093a",
       "title": "Why TV prices are beating inflation",
@@ -44,22 +77,6 @@
       "sourceUrl": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
       "tags": [
         "Rates"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "12396c3d4019e89f",
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "preview": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
-      "publishedAt": "2026-12-18T08:12:12Z",
-      "sourceLabel": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_campaign=rss&at_medium=RSS",
-      "tags": [
-        "Rates",
-        "Inflation"
       ],
       "readingMinutes": 1,
       "editorial": false
@@ -111,6 +128,22 @@
     }
   ],
   "archive": [
+    {
+      "id": "12396c3d4019e89f",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "preview": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
+      "publishedAt": "2026-12-18T08:12:12Z",
+      "sourceLabel": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_campaign=rss&at_medium=RSS",
+      "tags": [
+        "Rates",
+        "Inflation"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
     {
       "id": "6df61f07764b7592",
       "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
@@ -1623,21 +1656,6 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cdrv7jr8n74o?at_campaign=rss&at_medium=RSS",
       "tags": [
         "Rates",
-        "Inflation"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "4e17624b97963eaf",
-      "title": "Inflation is heating up but don't expect another crisis",
-      "preview": "Rising living costs could heap pressure on PM Andy Burnham though it depends what happens in the coming months.",
-      "summary": "Rising living costs could heap pressure on PM Andy Burnham though it depends what happens in the coming months.",
-      "whyItMatters": "Persistent inflation can keep bond yields higher and reduce the diversification benefit of nominal bonds during supply shocks. The practical response is usually broad diversification and an intentional duration mix, not a reaction to one data point.",
-      "publishedAt": "2026-08-19T11:27:39Z",
-      "sourceLabel": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cj63jr5r09zo?at_campaign=rss&at_medium=RSS",
-      "tags": [
         "Inflation"
       ],
       "readingMinutes": 1,
