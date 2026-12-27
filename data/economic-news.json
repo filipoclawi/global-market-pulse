@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:39:51Z",
-  "checkedAt": "2026-12-27T05:37:36Z",
-  "lastAttemptAt": "2026-12-27T05:37:36Z",
+  "generatedAt": "2026-12-27T13:06:58Z",
+  "checkedAt": "2026-12-27T13:06:58Z",
+  "lastAttemptAt": "2026-12-27T13:06:58Z",
   "dataAsOf": "2026-12-23",
   "windowStart": "2026-12-17",
   "refreshCadenceHours": 6,
@@ -16,7 +16,7 @@
   ],
   "staleSources": [],
   "briefingStale": false,
-  "freshStoryCount": 7,
+  "freshStoryCount": 5,
   "stories": [
     {
       "id": "642deecb2050f049",
@@ -95,36 +95,6 @@
       ],
       "readingMinutes": 1,
       "editorial": false
-    },
-    {
-      "id": "51a4fbdade085b09",
-      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-      "preview": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
-      "summary": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
-      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
-      "publishedAt": "2026-12-17T12:00:00Z",
-      "sourceLabel": "Bank of England",
-      "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-      "tags": [
-        "Rates"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "02458ddc22e502f6",
-      "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
-      "preview": "Exchange of letters between the Governor and the Chancellor",
-      "summary": "Exchange of letters between the Governor and the Chancellor",
-      "whyItMatters": "Persistent inflation can keep bond yields higher and reduce the diversification benefit of nominal bonds during supply shocks. The practical response is usually broad diversification and an intentional duration mix, not a reaction to one data point.",
-      "publishedAt": "2026-12-17T12:00:00Z",
-      "sourceLabel": "Bank of England",
-      "sourceUrl": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
-      "tags": [
-        "Inflation"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
     }
   ],
   "archive": [
@@ -171,6 +141,36 @@
       "sourceUrl": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_campaign=rss&at_medium=RSS",
       "tags": [
         "Rates"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
+    {
+      "id": "51a4fbdade085b09",
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "preview": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+      "summary": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
+      "publishedAt": "2026-12-17T12:00:00Z",
+      "sourceLabel": "Bank of England",
+      "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "tags": [
+        "Rates"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
+    {
+      "id": "02458ddc22e502f6",
+      "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+      "preview": "Exchange of letters between the Governor and the Chancellor",
+      "summary": "Exchange of letters between the Governor and the Chancellor",
+      "whyItMatters": "Persistent inflation can keep bond yields higher and reduce the diversification benefit of nominal bonds during supply shocks. The practical response is usually broad diversification and an intentional duration mix, not a reaction to one data point.",
+      "publishedAt": "2026-12-17T12:00:00Z",
+      "sourceLabel": "Bank of England",
+      "sourceUrl": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+      "tags": [
+        "Inflation"
       ],
       "readingMinutes": 1,
       "editorial": false
@@ -1625,38 +1625,6 @@
       "sourceUrl": "https://www.npr.org/2026/08/22/nx-s1-5941584/us-canada-tariffs",
       "tags": [
         "Trade"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "d1526f41f57a89b2",
-      "title": "US retail giant receives $1bn boost from tariff refunds",
-      "preview": "The US chain said it received a $994 million pre-tax reimbursement, which resulted in its second quarter operating income rising to $2.6bn.",
-      "summary": "The US chain said it received a $994 million pre-tax reimbursement, which resulted in its second quarter operating income rising to $2.6bn.",
-      "whyItMatters": "Growth affects corporate earnings and credit risk, while slower growth can eventually support high-quality bonds. Treat one release as evidence for the cycle, not as a stand-alone signal to switch asset classes.",
-      "publishedAt": "2026-08-19T17:07:49Z",
-      "sourceLabel": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c78gp4y8d3eo?at_campaign=rss&at_medium=RSS",
-      "tags": [
-        "Growth",
-        "Trade"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "51b5eacf3ea903ee",
-      "title": "Jump in energy bills drives UK inflation to highest rate for four months",
-      "preview": "A 2.9% rise in inflation had been widely expected by economists, with Chancellor John Healey saying the Iran war “continues to impact prices here at home”.",
-      "summary": "A 2.9% rise in inflation had been widely expected by economists, with Chancellor John Healey saying the Iran war “continues to impact prices here at home”.",
-      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
-      "publishedAt": "2026-08-19T16:12:27Z",
-      "sourceLabel": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cdrv7jr8n74o?at_campaign=rss&at_medium=RSS",
-      "tags": [
-        "Rates",
-        "Inflation"
       ],
       "readingMinutes": 1,
       "editorial": false
