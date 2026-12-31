@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-27T22:10:54Z",
-  "checkedAt": "2026-12-30T23:34:21Z",
-  "lastAttemptAt": "2026-12-30T23:34:21Z",
+  "checkedAt": "2026-12-31T06:10:23Z",
+  "lastAttemptAt": "2026-12-31T06:10:23Z",
   "dataAsOf": "2026-12-23",
-  "windowStart": "2026-12-20",
+  "windowStart": "2026-12-21",
   "refreshCadenceHours": 6,
   "sourcesChecked": [
     "Federal Reserve",
@@ -15,8 +15,8 @@
     "BBC News"
   ],
   "staleSources": [],
-  "briefingStale": false,
-  "freshStoryCount": 4,
+  "briefingStale": true,
+  "freshStoryCount": 2,
   "stories": [
     {
       "id": "642deecb2050f049",
