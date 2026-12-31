@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T22:10:54Z",
-  "checkedAt": "2026-12-31T14:25:21Z",
-  "lastAttemptAt": "2026-12-31T14:25:21Z",
-  "dataAsOf": "2026-12-23",
+  "generatedAt": "2026-12-31T23:30:47Z",
+  "checkedAt": "2026-12-31T23:30:47Z",
+  "lastAttemptAt": "2026-12-31T23:30:47Z",
+  "dataAsOf": "2026-12-31",
   "windowStart": "2026-12-21",
   "refreshCadenceHours": 6,
   "sourcesChecked": [
@@ -16,8 +16,23 @@
   ],
   "staleSources": [],
   "briefingStale": true,
-  "freshStoryCount": 2,
+  "freshStoryCount": 3,
   "stories": [
+    {
+      "id": "88e0d24070b78724",
+      "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+      "preview": "What the latest tariffs on Canadian imports will mean for the American car industry.",
+      "summary": "What the latest tariffs on Canadian imports will mean for the American car industry.",
+      "whyItMatters": "Trade restrictions can raise costs and weaken growth at the same time. This argues for geographic diversification and for avoiding a portfolio that depends on one inflation or policy outcome.",
+      "publishedAt": "2026-12-31T22:50:49Z",
+      "sourceLabel": "NPR",
+      "sourceUrl": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+      "tags": [
+        "Trade"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
     {
       "id": "642deecb2050f049",
       "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
@@ -65,7 +80,9 @@
       ],
       "readingMinutes": 1,
       "editorial": false
-    },
+    }
+  ],
+  "archive": [
     {
       "id": "ff1d6936beab8d40",
       "title": "Philip R. Lane: The December 2026 monetary policy decision",
@@ -80,9 +97,7 @@
       ],
       "readingMinutes": 1,
       "editorial": false
-    }
-  ],
-  "archive": [
+    },
     {
       "id": "12396c3d4019e89f",
       "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
@@ -1593,21 +1608,6 @@
       "publishedAt": "2026-08-25T02:51:53Z",
       "sourceLabel": "BBC News",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/c93vpd60654o?at_campaign=rss&at_medium=RSS",
-      "tags": [
-        "Trade"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "d5ab0562842c8c99",
-      "title": "The U.S. & Canada are fighting over tariffs. How is that affecting small businesses?",
-      "preview": "NPR's Danielle Kurtzleben speaks with Mike Roach and Kim Osgood, owners of Paloma Clothing in Portland, Ore., about how the tariff fight between the U.S. and Canada is affecting their business.",
-      "summary": "NPR's Danielle Kurtzleben speaks with Mike Roach and Kim Osgood, owners of Paloma Clothing in Portland, Ore., about how the tariff fight between the U.S. and Canada is affecting their business.",
-      "whyItMatters": "Trade restrictions can raise costs and weaken growth at the same time. This argues for geographic diversification and for avoiding a portfolio that depends on one inflation or policy outcome.",
-      "publishedAt": "2026-08-22T21:16:39Z",
-      "sourceLabel": "NPR",
-      "sourceUrl": "https://www.npr.org/2026/08/22/nx-s1-5941703/the-u-s-canada-are-fighting-over-tariffs-how-is-that-affecting-small-businesses",
       "tags": [
         "Trade"
       ],
