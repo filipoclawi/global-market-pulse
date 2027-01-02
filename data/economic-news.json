@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T06:44:54Z",
-  "checkedAt": "2027-01-02T06:00:01Z",
-  "lastAttemptAt": "2027-01-02T06:00:01Z",
-  "dataAsOf": "2027-01-01",
+  "generatedAt": "2027-01-02T13:35:32Z",
+  "checkedAt": "2027-01-02T13:35:32Z",
+  "lastAttemptAt": "2027-01-02T13:35:32Z",
+  "dataAsOf": "2027-01-02",
   "windowStart": "2026-12-23",
   "refreshCadenceHours": 6,
   "sourcesChecked": [
@@ -16,8 +16,24 @@
   ],
   "staleSources": [],
   "briefingStale": true,
-  "freshStoryCount": 3,
+  "freshStoryCount": 2,
   "stories": [
+    {
+      "id": "0033c8da7244ed31",
+      "title": "Middle East conflict could tip world closer to recession, economist warns",
+      "preview": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.",
+      "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.",
+      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
+      "publishedAt": "2027-01-02T10:51:56Z",
+      "sourceLabel": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_campaign=rss&at_medium=RSS",
+      "tags": [
+        "Rates",
+        "Inflation"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
     {
       "id": "917fbf6f107520a2",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -64,22 +80,6 @@
       ],
       "readingMinutes": 1,
       "editorial": false
-    },
-    {
-      "id": "0a11a822f06787a6",
-      "title": "Personal Income and Outlays, November 2026",
-      "preview": "Personal income increased $94.3 billion (0.3 percent at a monthly rate) in November, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)-personal income less…",
-      "summary": "Personal income increased $94.3 billion (0.3 percent at a monthly rate) in November, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)-personal income less personal current taxes-increased $85.6 billion (0.3 percent), and personal consumption expenditures (PCE) increased $89.2 billion (0.4 percent). Personal outlays-the sum of PCE, personal interest payments, and personal current transfer payments-increased $96.0 billion in November. Personal saving was $1.04 trillion, and the personal saving rate-personal saving as a percentage of DPI-was 4.2 percent.",
-      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
-      "publishedAt": "2026-12-23T13:30:00Z",
-      "sourceLabel": "U.S. Bureau of Economic Analysis",
-      "sourceUrl": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
-      "tags": [
-        "Rates",
-        "Growth"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
     }
   ],
   "archive": [
@@ -94,6 +94,22 @@
       "sourceUrl": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
       "tags": [
         "Trade"
+      ],
+      "readingMinutes": 1,
+      "editorial": false
+    },
+    {
+      "id": "0a11a822f06787a6",
+      "title": "Personal Income and Outlays, November 2026",
+      "preview": "Personal income increased $94.3 billion (0.3 percent at a monthly rate) in November, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)-personal income less…",
+      "summary": "Personal income increased $94.3 billion (0.3 percent at a monthly rate) in November, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)-personal income less personal current taxes-increased $85.6 billion (0.3 percent), and personal consumption expenditures (PCE) increased $89.2 billion (0.4 percent). Personal outlays-the sum of PCE, personal interest payments, and personal current transfer payments-increased $96.0 billion in November. Personal saving was $1.04 trillion, and the personal saving rate-personal saving as a percentage of DPI-was 4.2 percent.",
+      "whyItMatters": "Bond prices and borrowing costs are most sensitive to the path of policy rates. For a long-term portfolio, the useful question is whether the news changes expected inflation and the likely neutral rate—not whether one meeting surprises markets.",
+      "publishedAt": "2026-12-23T13:30:00Z",
+      "sourceLabel": "U.S. Bureau of Economic Analysis",
+      "sourceUrl": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "tags": [
+        "Rates",
+        "Growth"
       ],
       "readingMinutes": 1,
       "editorial": false
@@ -1593,21 +1609,6 @@
       "publishedAt": "2026-08-26T09:45:46Z",
       "sourceLabel": "BBC News",
       "sourceUrl": "https://www.bbc.co.uk/news/videos/cly7nm72ne0o?at_campaign=rss&at_medium=RSS",
-      "tags": [
-        "Inflation"
-      ],
-      "readingMinutes": 1,
-      "editorial": false
-    },
-    {
-      "id": "6466954d9151a08d",
-      "title": "Winter energy prices expected to rise to three-year high",
-      "preview": "Millions of households will be affected by an increase in the energy price cap by regulator Ofgem.",
-      "summary": "Millions of households will be affected by an increase in the energy price cap by regulator Ofgem.",
-      "whyItMatters": "Persistent inflation can keep bond yields higher and reduce the diversification benefit of nominal bonds during supply shocks. The practical response is usually broad diversification and an intentional duration mix, not a reaction to one data point.",
-      "publishedAt": "2026-08-25T23:07:29Z",
-      "sourceLabel": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqjkl1xvgw5o?at_campaign=rss&at_medium=RSS",
       "tags": [
         "Inflation"
       ],
